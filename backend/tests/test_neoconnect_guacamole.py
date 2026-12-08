@@ -24,7 +24,7 @@ BASE_URL = os.environ.get('REACT_APP_BACKEND_URL', 'https://action-steps-4.previ
 
 # Test credentials
 ADMIN_EMAIL = "admin@windesk.cloud"
-ADMIN_PASSWORD = "Admin123!"
+ADMIN_PASSWORD = os.environ.get("TEST_ADMIN_PASSWORD", "")
 
 
 class TestNeoConnectGuacamole:

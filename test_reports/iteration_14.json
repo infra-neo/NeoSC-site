@@ -43,7 +43,7 @@
     "backend": "100% (3/3 pytest, after ObjectId fix)",
     "frontend": "86% (6/7 verified — Quick Start full flow PASS; /login redirect blocked by pre-existing auth-persistence bug)"
   },
-  "test_credentials": "admin@windesk.cloud / Admin123! — via /login bypass-card (click on the card/email text). Login response key is access_token (not token).",
+  "test_credentials": "admin@windesk.cloud / REDACTED — via /login bypass-card (click on the card/email text). Login response key is access_token (not token).",
   "seed_data_creation": "Created and deleted one ephemeral workspace (TEST_WS_<uuid>) via POST then DELETE /api/workspaces in test_fresh_tenant_mode.py — no residual seed data.",
   "retest_needed": true,
   "main_agent_can_self_test": false,

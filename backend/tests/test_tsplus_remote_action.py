@@ -14,8 +14,8 @@ if not BASE_URL:
     except Exception:
         pass
 
-ADMIN = {"email": "admin@windesk.cloud", "password": "Admin123!"}
-USER = {"email": "usuario1@windesk.cloud", "password": "Demo123!"}
+ADMIN = {"email": "admin@windesk.cloud", "password": os.environ.get("TEST_ADMIN_PASSWORD", "")}
+USER = {"email": "usuario1@windesk.cloud", "password": os.environ.get("TEST_USER_PASSWORD", "")}
 
 
 def _login(creds):

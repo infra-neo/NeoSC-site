@@ -38,7 +38,7 @@
     "backend": "100% (6/6 pytest passed in 100.28s)",
     "frontend": "100% (Step 1 TSplus banner+licenses, Step 2 VM-combo allow-rules for 3/10/25 users, OS options with Recomendado badge, sliders removed, full happy-path to /market/progress with live 12-step bar, /workspaces shows NEOSC-VDI cards with HTML5 buttons + netbird_ip + html5_access_url)"
   },
-  "test_credentials": "admin@windesk.cloud / Admin123! via /login bypass card (Platform Admin tile)",
+  "test_credentials": "admin@windesk.cloud / REDACTED via /login bypass card (Platform Admin tile)",
   "seed_data_creation": "Created 3 market_orders via pytest (auto-named NEOSC-VDI-XXXX, all reached status=active), 1 market_order via UI (Acme QA Corp / NEOSC-VDI-XXXX from Business tier + 10 users + M combo + Win Server 2025). /workspaces lists 5 NEOSC-VDI-* cards from iter-17 testing.",
   "retest_needed": false,
   "main_agent_can_self_test": true,

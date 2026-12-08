@@ -33,7 +33,7 @@
   "passed_tests": [
     "Landing page loads with correct branding and pricing cards",
     "GET /api/plans returns 3 plans (Starter, Business, Enterprise)",
-    "Admin login with admin@windesk.cloud / Admin123! works",
+    "Admin login with admin@windesk.cloud / REDACTED works",
     "Dashboard shows VMs and admin navigation for admin users",
     "All 23 backend API endpoints function correctly",
     "VM provisioning simulation completes successfully",

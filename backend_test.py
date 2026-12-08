@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """
 WinDesk Cloud Backend API Testing Suite
@@ -24,12 +25,12 @@ class WinDeskAPITester:
         
         # Test credentials from /app/memory/test_credentials.md
         self.admin_email = "admin@windesk.cloud"
-        self.admin_password = "Admin123!"
+        self.admin_password = os.environ.get("TEST_ADMIN_PASSWORD", "")
         
         # Test user for registration
         timestamp = datetime.now().strftime("%H%M%S")
         self.test_email = f"test_user_{timestamp}@example.com"
-        self.test_password = "TestPass123!"
+        self.test_password = os.environ.get("TEST_USER_PASSWORD", "")
         self.test_name = f"Test User {timestamp}"
 
     def log(self, message, level="INFO"):

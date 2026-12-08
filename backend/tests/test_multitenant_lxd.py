@@ -29,7 +29,7 @@ def _load_backend_url():
 BASE_URL = _load_backend_url()
 _created = {}  # shared state across test classes
 ADMIN_EMAIL = "admin@windesk.cloud"
-ADMIN_PASSWORD = "Admin123!"
+ADMIN_PASSWORD = os.environ.get("TEST_ADMIN_PASSWORD", "")
 
 
 # ---------- Fixtures ----------

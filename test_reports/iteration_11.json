@@ -30,7 +30,7 @@
     "/app/backend/tests/test_sse_notifications_invites.py"
   ],
   "success_rate": {"backend": "100% (16/16)", "frontend": "100% (all critical flows verified)"},
-  "test_credentials": "admin@windesk.cloud / Admin123! (admin) and usuario1@windesk.cloud / Demo123! (user). Login returns { access_token, token_type, user } — NOT { token } (key name is access_token).",
+  "test_credentials": "admin@windesk.cloud / REDACTED (admin) and usuario1@windesk.cloud / REDACTED (user). Login returns { access_token, token_type, user } — NOT { token } (key name is access_token).",
   "seed_data_creation": "Test invitees with unique `fe_test_{marker}@example.com` and `test_invitee_{uuid}@example.com` prefixes created in db.users + db.mock_emails. Not cleaned up; harmless since they have no password. Main agent may want a cleanup script that deletes users matching ^(fe_test_|test_invitee_).",
   "retest_needed": false,
   "main_agent_can_self_test": true,

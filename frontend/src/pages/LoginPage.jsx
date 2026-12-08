@@ -22,12 +22,15 @@ async function generateCodeChallenge(verifier) {
     .replace(/=/g, '');
 }
 
-const QUICK_ACCOUNTS = [
-  { email: 'admin@windesk.cloud', password: 'Admin123!', label: 'Platform Admin', role: 'admin', icon: Crown, color: 'text-orange-400', bg: 'bg-orange-500/10 border-orange-500/30 hover:bg-orange-500/20' },
-  { email: 'usuario1@windesk.cloud', password: 'Demo123!', label: 'Usuario Demo 1', role: 'user', icon: Users, color: 'text-cyan-400', bg: 'bg-cyan-500/10 border-cyan-500/30 hover:bg-cyan-500/20' },
-  { email: 'usuario2@windesk.cloud', password: 'Demo123!', label: 'Usuario Demo 2', role: 'user', icon: Users, color: 'text-cyan-400', bg: 'bg-cyan-500/10 border-cyan-500/30 hover:bg-cyan-500/20' },
-  { email: 'usuario3@windesk.cloud', password: 'Demo123!', label: 'Usuario Demo 3', role: 'user', icon: Users, color: 'text-cyan-400', bg: 'bg-cyan-500/10 border-cyan-500/30 hover:bg-cyan-500/20' },
+const QUICK_ACCOUNTS_ALL = [
+  { email: 'admin@windesk.cloud', password: process.env.REACT_APP_DEV_ADMIN_PASSWORD || '', label: 'Platform Admin', role: 'admin', icon: Crown, color: 'text-orange-400', bg: 'bg-orange-500/10 border-orange-500/30 hover:bg-orange-500/20' },
+  { email: 'usuario1@windesk.cloud', password: process.env.REACT_APP_DEV_USER_PASSWORD || '', label: 'Usuario Demo 1', role: 'user', icon: Users, color: 'text-cyan-400', bg: 'bg-cyan-500/10 border-cyan-500/30 hover:bg-cyan-500/20' },
+  { email: 'usuario2@windesk.cloud', password: process.env.REACT_APP_DEV_USER_PASSWORD || '', label: 'Usuario Demo 2', role: 'user', icon: Users, color: 'text-cyan-400', bg: 'bg-cyan-500/10 border-cyan-500/30 hover:bg-cyan-500/20' },
+  { email: 'usuario3@windesk.cloud', password: process.env.REACT_APP_DEV_USER_PASSWORD || '', label: 'Usuario Demo 3', role: 'user', icon: Users, color: 'text-cyan-400', bg: 'bg-cyan-500/10 border-cyan-500/30 hover:bg-cyan-500/20' },
 ];
+// Acceso rápido solo en desarrollo local (REACT_APP_DEV_QUICK_LOGIN=true).
+// Las contraseñas vienen de variables de entorno; nunca van en el código.
+const QUICK_ACCOUNTS = process.env.REACT_APP_DEV_QUICK_LOGIN === 'true' ? QUICK_ACCOUNTS_ALL : [];
 
 export default function LoginPage() {
   const navigate = useNavigate();

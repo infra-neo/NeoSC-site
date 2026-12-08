@@ -10,9 +10,9 @@ BASE_URL = os.environ.get("REACT_APP_BACKEND_URL", "https://action-steps-4.previ
 API = f"{BASE_URL}/api"
 
 ADMIN_EMAIL = "admin@windesk.cloud"
-ADMIN_PASS = "Admin123!"
+ADMIN_PASS = os.environ.get("TEST_ADMIN_PASSWORD", "")
 USER_EMAIL = "usuario1@windesk.cloud"
-USER_PASS = "Demo123!"
+USER_PASS = os.environ.get("TEST_USER_PASSWORD", "")
 
 
 def _login(email: str, password: str) -> str:

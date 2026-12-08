@@ -36,7 +36,7 @@
     "backend": "100% (11/11 pytest)",
     "frontend": "100% (7/7 verified flows)"
   },
-  "test_credentials": "admin@windesk.cloud / Admin123! via /login bypass card. Login returns access_token in body (NOT cookie).",
+  "test_credentials": "admin@windesk.cloud / REDACTED via /login bypass card. Login returns access_token in body (NOT cookie).",
   "seed_data_creation": "Created tenants via pytest: 'test-t-<uuid8>' (plan=trial→pro, status=lockdown) — remains in DB. Created via UI: 'uitest<6digits>' (plan=business, status=lockdown). Invited user 'TEST_inv_<6hex>@windesk.cloud'. No teardown — see action_items.",
   "retest_needed": false,
   "main_agent_can_self_test": true,

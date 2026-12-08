@@ -19,7 +19,7 @@ with open("/app/frontend/.env") as fh:
 
 API = f"{BASE_URL}/api"
 ADMIN_EMAIL = "admin@windesk.cloud"
-ADMIN_PASSWORD = "Admin123!"
+ADMIN_PASSWORD = os.environ.get("TEST_ADMIN_PASSWORD", "")
 EXPECTED_EXPOSE_URL = "https://vdi.eu1.netbird.services"
 VM_NAME_RE = re.compile(r"^NEOSC-VDI-[0-9A-F]{4}$")
 

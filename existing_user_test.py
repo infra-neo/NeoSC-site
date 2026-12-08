@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """
 Test onboarding status for existing users (should not trigger onboarding)
@@ -14,7 +15,7 @@ def test_existing_user_onboarding():
     # Login with existing admin user
     login_data = {
         "email": "admin@windesk.cloud",
-        "password": "Admin123!"
+        "password": os.environ.get("TEST_ADMIN_PASSWORD", "")
     }
     
     print("🔍 Testing existing user onboarding status...")

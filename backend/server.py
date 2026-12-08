@@ -12,6 +12,7 @@ import uuid
 from datetime import datetime, timezone
 import secrets
 import hashlib
+APP_CONTAINER_PASSWORD = os.environ.get("NEOSC_APP_PASSWORD") or secrets.token_urlsafe(16)
 import httpx
 from emergentintegrations.llm.chat import LlmChat, UserMessage
 
@@ -3311,7 +3312,7 @@ async def install_app(app_id: str, user: dict = Depends(get_current_user)):
         description=f"NeoSC App: {app['name']}",
         profiles=["default"], storage_pool="dir",
         project=lxd_client.LXD_PROJECT,
-        username="neosc", password="neosc-app-2026",
+        username="neosc", password=APP_CONTAINER_PASSWORD,
     )
     if result.get("ok"):
         await lxd_client.change_instance_state(container_name, "start", project=lxd_client.LXD_PROJECT)
@@ -3319,7 +3320,7 @@ async def install_app(app_id: str, user: dict = Depends(get_current_user)):
         guac_r = await guacamole_client.create_connection(
             name=f"NeoApp-{app['name']}", protocol=app["protocol"],
             hostname=container_name, port=app["port"],
-            username="neosc", password="neosc-app-2026",
+            username="neosc", password=APP_CONTAINER_PASSWORD,
         )
         await create_audit_log(user["id"], user.get("email",""), "app_install", f"app:{app_id}", f"container:{container_name}")
         return {"ok": True, "container": container_name, "guacamole": guac_r}
@@ -5352,10 +5353,10 @@ async def seed_data():
     default_tid = default_tenant["id"]
 
     admin_email = os.environ.get("ADMIN_EMAIL", "admin@windesk.cloud")
-    admin_password = os.environ.get("ADMIN_PASSWORD", "Admin123!")
+    admin_password = os.environ.get("ADMIN_PASSWORD", "")
 
     existing_admin = await db.users.find_one({"email": admin_email})
-    if not existing_admin:
+    if not existing_admin and admin_password:
         admin_user = User(
             email=admin_email,
             name="Platform Admin",
@@ -5371,13 +5372,13 @@ async def seed_data():
         logger.info(f"Admin user seeded: {admin_email}")
 
     demo_users = [
-        {"email": "usuario1@windesk.cloud", "name": "Usuario Demo 1", "password": "Demo123!"},
-        {"email": "usuario2@windesk.cloud", "name": "Usuario Demo 2", "password": "Demo123!"},
-        {"email": "usuario3@windesk.cloud", "name": "Usuario Demo 3", "password": "Demo123!"},
+        {"email": "usuario1@windesk.cloud", "name": "Usuario Demo 1", "password": os.environ.get("DEMO_USER_PASSWORD", "")},
+        {"email": "usuario2@windesk.cloud", "name": "Usuario Demo 2", "password": os.environ.get("DEMO_USER_PASSWORD", "")},
+        {"email": "usuario3@windesk.cloud", "name": "Usuario Demo 3", "password": os.environ.get("DEMO_USER_PASSWORD", "")},
     ]
     for du in demo_users:
         existing = await db.users.find_one({"email": du["email"]})
-        if not existing:
+        if not existing and du["password"]:
             user = User(
                 email=du["email"],
                 name=du["name"],

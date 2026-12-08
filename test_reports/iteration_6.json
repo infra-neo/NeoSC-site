@@ -78,8 +78,8 @@
     "frontend": "100% (all Zitadel and NetBird admin features working)"
   },
   "test_credentials": {
-    "admin": "admin@windesk.cloud / Admin123!",
-    "demo_users": ["usuario1@windesk.cloud / Demo123!"]
+    "admin": "admin@windesk.cloud / REDACTED",
+    "demo_users": ["usuario1@windesk.cloud / REDACTED"]
   },
   "seed_data_creation": "None - using real Zitadel and NetBird data",
   "retest_needed": false,

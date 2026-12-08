@@ -17,15 +17,15 @@ N8N_KEY = os.environ.get("N8N_KEY") or "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ
 # NeoSC backend (preview)
 NEOSC_API = "https://action-steps-4.preview.emergentagent.com/api"
 ADMIN_EMAIL = "admin@windesk.cloud"
-ADMIN_PASS = "Admin123!"
+ADMIN_PASS = os.environ.get("TEST_ADMIN_PASSWORD", "")
 
 # Third-party tokens (same the platform uses)
 OPENNEBULA_API = "http://149.56.241.64:3000/api"
-OPENNEBULA_TOKEN = "9c632dc1ac0b26ab925717ba62a2b0e535476a1d1b57ecbd7b58aae84cbb9113"
+OPENNEBULA_TOKEN = os.environ.get("OPENNEBULA_TOKEN", "")
 NETBIRD_API = "https://api.netbird.io"
-NETBIRD_TOKEN = "nbp_OJadsrm9YusgaWHrnWQpdZZydYffG811DIL9"
+NETBIRD_TOKEN = os.environ.get("NETBIRD_TOKEN", "")
 ZITADEL_DOMAIN = "https://beyondcloud-nxm7ab.us1.zitadel.cloud"
-ZITADEL_TOKEN = "NsXZCNkadmuKysEBT45K88gh8urvDjjwBJCWUhLzHdIAR1qiXbz5tQnV4rniPl12vOuzXMY"
+ZITADEL_TOKEN = os.environ.get("ZITADEL_TOKEN", "")
 
 
 # ── helpers ──────────────────────────────────────────────────────────────────

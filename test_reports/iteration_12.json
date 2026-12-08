@@ -33,7 +33,7 @@
     "backend": "100% (13/13 executed, 1 skipped due to empty env)",
     "frontend": "100% (all critical flows verified)"
   },
-  "test_credentials": "admin@windesk.cloud / Admin123! (admin role) — login response key is access_token (NOT token). Bypass cards work on /login by clicking user email text.",
+  "test_credentials": "admin@windesk.cloud / REDACTED (admin role) — login response key is access_token (NOT token). Bypass cards work on /login by clicking user email text.",
   "seed_data_creation": "Created TEST_RetryOrg market_order for retry_count verification (persists in db.market_orders; safe to leave — consumed by retry endpoint only).",
   "retest_needed": false,
   "main_agent_can_self_test": true,

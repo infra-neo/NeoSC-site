@@ -33,8 +33,8 @@
     "Landing page loads with hero, CTA buttons (Try Live Demo, View Pricing, Windows VDI Cloud)",
     "Landing page has navigation (Demo, Pricing, Features, Sign In, Start Free Trial)",
     "Login page renders with email/password fields and Zitadel SSO button",
-    "Login with admin@windesk.cloud / Admin123! redirects to /dashboard",
-    "Login with usuario1@windesk.cloud / Demo123! redirects to /dashboard",
+    "Login with admin@windesk.cloud / REDACTED redirects to /dashboard",
+    "Login with usuario1@windesk.cloud / REDACTED redirects to /dashboard",
     "Dashboard shows KPIs (Workspaces, Sessions, Users, Uptime), Quick Actions, Active Sessions section",
     "Sidebar navigation includes all required items with Windows VDI Market highlighted as NEW",
     "Market page /market shows 3 plans (Starter $50, Business $100, Enterprise $200) with monthly/annual toggle",
@@ -63,8 +63,8 @@
     "frontend": "100% (all pages load and function correctly)"
   },
   "test_credentials": {
-    "admin": "admin@windesk.cloud / Admin123!",
-    "demo_users": ["usuario1@windesk.cloud / Demo123!", "usuario2@windesk.cloud / Demo123!", "usuario3@windesk.cloud / Demo123!"]
+    "admin": "admin@windesk.cloud / REDACTED",
+    "demo_users": ["usuario1@windesk.cloud / REDACTED", "usuario2@windesk.cloud / REDACTED", "usuario3@windesk.cloud / REDACTED"]
   },
   "seed_data_creation": "Admin and demo users are seeded on backend startup via seed_data() function",
   "retest_needed": false,

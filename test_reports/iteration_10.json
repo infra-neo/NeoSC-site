@@ -37,7 +37,7 @@
   ],
   "updated_files": ["/app/backend/tests/test_tsplus_remote_action.py"],
   "success_rate": {"backend": "100% (14/14)", "frontend": "100% (TSplus tab + RDP modal)"},
-  "test_credentials": {"admin": "admin@windesk.cloud / Admin123!", "user": "usuario1@windesk.cloud / Demo123!"},
+  "test_credentials": {"admin": "admin@windesk.cloud / REDACTED", "user": "usuario1@windesk.cloud / REDACTED"},
   "seed_data_creation": "Modified ws-remote-desktop and ws-1panel rdp credentials during testing (TEST_ prefixed user). ws-remote-desktop currently has rdp_username=testuser (cleanup not needed — these are demo workspaces).",
   "retest_needed": false,
   "should_main_agent_self_test": true,
