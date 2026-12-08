@@ -17,9 +17,9 @@ BASE_URL = os.environ.get("REACT_APP_BACKEND_URL", "").rstrip("/")
 assert BASE_URL, "REACT_APP_BACKEND_URL is required"
 
 ADMIN_EMAIL = "admin@windesk.cloud"
-ADMIN_PASSWORD = "Admin123!"
+ADMIN_PASSWORD = os.environ.get("TEST_ADMIN_PASSWORD", "")
 USER_EMAIL = "usuario1@windesk.cloud"
-USER_PASSWORD = "Demo123!"
+USER_PASSWORD = os.environ.get("TEST_USER_PASSWORD", "")
 
 
 # ---------- Fixtures ----------

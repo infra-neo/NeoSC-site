@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """
 WinDesk Cloud Onboarding API Testing Suite
@@ -20,7 +21,7 @@ class OnboardingAPITester:
         # Create a new user for onboarding testing
         timestamp = datetime.now().strftime("%H%M%S")
         self.new_user_email = f"newuser_{timestamp}@test.com"
-        self.new_user_password = "Test123!"
+        self.new_user_password = os.environ.get("TEST_USER_PASSWORD", "")
         self.new_user_name = f"New User {timestamp}"
         
         # Test organization data

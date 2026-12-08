@@ -153,12 +153,6 @@ const Login = () => {
               Crear una
             </Link>
           </div>
-
-          <div className="mt-4 p-3 rounded-lg bg-elevated border border-custom text-center">
-            <p className="text-xs text-muted2 mono">
-              Demo: usuario1@windesk.cloud / Demo123!
-            </p>
-          </div>
         </div>
       </div>
     </div>

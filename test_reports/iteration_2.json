@@ -15,7 +15,7 @@
     "API Health Check and Root Endpoint",
     "GET /api/plans returns 3 plans (Starter, Business, Enterprise)",
     "User registration and login with proper cookie handling",
-    "Admin login with admin@windesk.cloud / Admin123! works",
+    "Admin login with admin@windesk.cloud / REDACTED works",
     "Order creation, payment simulation, and VM provisioning",
     "VM management (metrics, restart, snapshot, access URLs)",
     "GET /api/admin/stats returns dashboard statistics",

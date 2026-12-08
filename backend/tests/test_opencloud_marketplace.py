@@ -20,7 +20,7 @@ if not BASE_URL:
 
 API = f"{BASE_URL}/api"
 ADMIN_EMAIL = "admin@windesk.cloud"
-ADMIN_PASSWORD = "Admin123!"
+ADMIN_PASSWORD = os.environ.get("TEST_ADMIN_PASSWORD", "")
 
 
 # ---------- fixtures ----------
@@ -150,7 +150,7 @@ class TestInstantiate:
 class TestNetBirdCloud:
     def test_setup_key_creation_directly(self):
         """Sanity: confirm the token can actually mint a setup key on api.netbird.io."""
-        token = "nbp_OJadsrm9YusgaWHrnWQpdZZydYffG811DIL9"
+        token = os.environ.get("NETBIRD_CLOUD_TOKEN", "")
         r = requests.post(
             "https://api.netbird.io/api/setup-keys",
             headers={"Authorization": f"Token {token}",

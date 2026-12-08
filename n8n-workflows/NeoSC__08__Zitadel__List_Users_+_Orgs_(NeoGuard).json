@@ -31,7 +31,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "Bearer NsXZCNkadmuKysEBT45K88gh8urvDjjwBJCWUhLzHdIAR1qiXbz5tQnV4rniPl12vOuzXMY"
+              "value": "Bearer REDACTED"
             }
           ]
         },
@@ -78,7 +78,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "Bearer NsXZCNkadmuKysEBT45K88gh8urvDjjwBJCWUhLzHdIAR1qiXbz5tQnV4rniPl12vOuzXMY"
+              "value": "Bearer REDACTED"
             }
           ]
         },

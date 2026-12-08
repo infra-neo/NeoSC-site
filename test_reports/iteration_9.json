@@ -59,7 +59,7 @@
     "frontend": "100% (all UI elements verified)"
   },
   "test_credentials": {
-    "admin": "admin@windesk.cloud / Admin123!",
+    "admin": "admin@windesk.cloud / REDACTED",
     "auth_method": "Bypass login via user cards"
   },
   "seed_data_creation": "Created test tenants during API testing (TEST_NeoConnect_*, TEST_Zitadel_*, TEST_AutoProv_*)",

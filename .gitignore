@@ -138,3 +138,10 @@ frontend/node_modules/.cache/default-development/23.pack
 frontend/node_modules/.cache/default-development/1.pack
 frontend/node_modules/.cache/default-development/18.pack
 frontend/node_modules/.cache/default-development/3.pack
+
+# Secrets and client certificates
+*.key
+*.pfx
+*.p12
+*.pem
+backend/lxd-client*

@@ -11,9 +11,9 @@ BASE_URL = os.environ.get('REACT_APP_BACKEND_URL', '').rstrip('/')
 
 # Test credentials from test_credentials.md
 ADMIN_EMAIL = "admin@windesk.cloud"
-ADMIN_PASSWORD = "Admin123!"
+ADMIN_PASSWORD = os.environ.get("TEST_ADMIN_PASSWORD", "")
 DEMO_USER_EMAIL = "usuario1@windesk.cloud"
-DEMO_USER_PASSWORD = "Demo123!"
+DEMO_USER_PASSWORD = os.environ.get("TEST_USER_PASSWORD", "")
 
 
 class TestHealthAndRoot:
