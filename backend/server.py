@@ -1934,7 +1934,7 @@ async def get_organizations(user: dict = Depends(get_current_user)):
         )
         org_doc = default_org.model_dump()
         org_doc['created_at'] = org_doc['created_at'].isoformat()
-        await db.organizations.insert_one(org_doc)
+        await db.organizations.insert_one(dict(org_doc))  # insert copia: Mongo agrega _id al dict
         orgs = [org_doc]
     return orgs
 
